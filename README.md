@@ -21,14 +21,13 @@ A simple banking system application that allows users to manage their bank accou
 
 ## Technologies Used
 
-- Programming Language: (e.g. Java / Python)  
-- Database: (e.g. MySQL)  
-- GUI: (e.g. Tkinter / JavaFX / Flutter)
+- Programming Language: Python  
+- Database: MySQL  
+- GUI: Tkinter 
 
 ## Future Improvements
 
-- Add authentication (password / OTP) for better security  
-- Add transaction history  
+- Add authentication (account number) for better security   
 - Improve UI/UX design  
 - Add validation and error handling  
 
